@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "com.visualtoggle2.client.mixin",
+  "refmap": "visual-toggle-mod-2-refmap.json",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientWorldMixin",
+    "ClientExplosionMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "AppleSkinHudOverlayMixin",
+    "AppleSkinTooltipOverlayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

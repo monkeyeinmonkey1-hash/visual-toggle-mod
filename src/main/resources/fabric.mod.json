@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "visualtoggle2",
+  "version": "1.0.0",
+  "name": "Visual Toggle Mod 2",
+  "description": "Three keybinds to toggle visual settings.\n\n[H] Visual: Normal weather + time (ON) / Clear weather + noon (OFF)\n[B] Effects: Damage Tilt, View Bobbing, FOV Effects, All Particles, AppleSkin HUD off\n[Z] Fullbright: Max Gamma with smooth transition\n\nAll keybinds rebindable in Options > Controls > Visual Toggle Mod 2.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.visualtoggle2.client.VisualToggleMod"]
+  },
+  "mixins": ["visualtoggle2.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  },
+  "suggests": {
+    "appleskin": "*"
+  },
+  "custom": {
+    "badoptimizations:incompatibilities": [
+      "enable_lightmap_caching",
+      "enable_sky_angle_caching_in_worldrenderer",
+      "enable_sky_color_caching"
+    ]
+  }
+}
